@@ -19,7 +19,7 @@ const HeroSection = () => {
 
             <div className = "w-20 h-0.5 rounded-full bg-sky-500"></div>
 
-            <p className = "max-w-md max-[500px]:max-w-xs text-neutral-400 leading-6 tracking-wider">I build fast, accessible web interfaces with React and Next.js.</p>
+            <p className = "max-w-md max-[500px]:max-w-xs text-neutral-400 leading-6 tracking-wider">I build fast, accessible web interfaces with React , Next.js and TypeScript.</p>
 
             <div className = "mt-2 flex max-[300px]:flex-wrap justify-center items-center gap-4">
                 <Link href = '#projects' className = "capitalize rounded-lg py-2.5 px-3 bg-sky-600 hover:bg-sky-700 transition-all text-white">view work</Link>

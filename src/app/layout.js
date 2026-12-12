@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Sadra Nafe — Frontend Developer",
-  description: "Portfolio of Sadra Nafe, a frontend developer and computer engineering student building modern, user-centered web applications with React and Next.js.",
+  description: "Portfolio of Sadra Nafe, a frontend developer and computer engineering student building modern, user-centered web applications with React , Next.js and TypeScript.",
 };
 
 export default function RootLayout({ children }) {
