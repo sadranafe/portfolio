@@ -1,6 +1,17 @@
 const workProjects = [
     {
         id : 1,
+        title : 'Bonauro',
+        fa : 'بنآرو',
+        year : '2026',
+        role : '',
+        desc : '',
+        tech : [],
+        github : '',
+        live : '',
+    },
+    {
+        id : 2,
         title : 'Satia Khodro',
         fa : 'ساتیا خودرو',
         year : '2026',
@@ -11,7 +22,7 @@ const workProjects = [
         live : '',
     },
     {
-        id : 2,
+        id : 3,
         title : 'BimeSea',
         fa : 'بیمه سی',
         year : '2026',
@@ -22,7 +33,7 @@ const workProjects = [
         live : '',
     },
     {
-        id : 3,
+        id : 4,
         title : 'Hamyar',
         fa : 'همیار',
         year : '2026',
@@ -33,7 +44,7 @@ const workProjects = [
         live : '',
     },
     {
-        id : 4,
+        id : 5,
         title : 'HealthSea',
         fa : 'هلسی',
         year : '2026',
@@ -44,7 +55,7 @@ const workProjects = [
         live : '',
     },
     {
-        id : 5,
+        id : 6,
         title : 'Fara Pay Pars',
         fa : 'فراپی پارس',
         year : '2026',
